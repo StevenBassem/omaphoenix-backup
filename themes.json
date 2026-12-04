@@ -1,0 +1,89 @@
+{
+  "active": "lupine",
+  "entries": [
+    {
+      "id": "argentina-light",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/santiagoei/omarchy-argentina-light.git",
+        "commit": "d7f549cd51d326819986a673606667f3f1658a72"
+      }
+    },
+    {
+      "id": "milkmatcha-light",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/hipsterusername/omarchy-milkmatcha-light-theme.git",
+        "commit": "f6383965db0779d51e1c89aeb0917779fe0c25a5"
+      }
+    },
+    {
+      "id": "quattrocento-light",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/r-bart/omarchy-quattrocento-light-theme.git",
+        "commit": "a2094b3a79aa23f22e6be01e26d4f4204256c7cf"
+      }
+    },
+    {
+      "id": "sakura-mochi",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/OldJobobo/omarchy-sakura-mochi-theme.git",
+        "commit": "a64fd93e43838366eab7884db6c49721e4d0d27c"
+      }
+    },
+    {
+      "id": "snow",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/bjarneo/omarchy-snow-theme.git",
+        "commit": "bfccca5bda969bc619af9db9f37da91e9fd52947"
+      }
+    },
+    {
+      "id": "solarized-light",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/dfrico/omarchy-solarized-light-theme.git",
+        "commit": "e7cd8f3024f34105e31faa8d83db1852a5131850"
+      }
+    },
+    {
+      "id": "tokyo-day",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/lexeko/omarchy-tokyo-day-theme",
+        "commit": "6292192958982dba4f40e48aa32e499e44887c56"
+      }
+    },
+    {
+      "id": "venice-from-above",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/mattbbia/venice-from-above.git",
+        "commit": "f19b64add63932b855d9b3b4cd2cb8e46f16fdb3"
+      }
+    },
+    {
+      "id": "vitesse-light",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/AkaraChen/omarchy-vitesse-light-theme.git",
+        "commit": "315eaf6d253d14a399bd0cf632c555cc89f3c41d"
+      }
+    },
+    {
+      "id": "whitegold",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/HANCORE-linux/omarchy-whitegold-theme.git",
+        "commit": "9c1be0b98adeef7d7677bf45d81dbdbf886c391b"
+      }
+    },
+    {
+      "id": "windows-xp",
+      "kind": "copy"
+    }
+  ]
+}

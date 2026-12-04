@@ -1,0 +1,6 @@
+[default-nodes]
+default.configured.audio.sink=bluez_output.5E_EC_9B_76_65_06.1
+default.configured.audio.sink.0=alsa_output.pci-0000_00_1f.3.analog-stereo
+default.configured.audio.sink.1=bluez_output.91_EB_75_C4_2F_19.1
+default.configured.audio.sink.2=alsa_output.pci-0000_00_1f.3.hdmi-stereo
+default.configured.audio.sink.3=bluez_output.E0_A5_F7_6E_F6_14.1

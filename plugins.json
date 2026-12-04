@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "id": "gladimdim.omakey",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/gladimdim/omakey-omarchy-plugin.git",
+        "commit": "c885c3298c058e662e94bd56bb168e8207575f82"
+      }
+    },
+    {
+      "id": "pomodoro-omarchy",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/binoymanoj/pomodoro-omarchy.git",
+        "commit": "8cb139d5c1b0a919d51c4fb0fffc983a476e4a1c"
+      }
+    },
+    {
+      "id": "steven.weather",
+      "kind": "copy"
+    },
+    {
+      "id": "tmn73.calendar",
+      "kind": "git",
+      "ref": {
+        "url": "https://github.com/tmn73/omarchy-calendar.git",
+        "commit": "e14d54254c3852cef09d6e802692e2838cecfbdc"
+      }
+    }
+  ]
+}

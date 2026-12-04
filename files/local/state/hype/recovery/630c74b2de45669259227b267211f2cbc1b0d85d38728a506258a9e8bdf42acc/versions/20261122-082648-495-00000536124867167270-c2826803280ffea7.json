@@ -1,0 +1,18 @@
+{
+    "anchor": 0,
+    "conflict": false,
+    "header": "---\ntheme: tokyo-night\n---\n",
+    "path": "",
+    "saved": "---\ntheme: tokyo-night\n---\n\n# Your next idea\n",
+    "selected": 0,
+    "sha256": "c2826803280ffea7e63e2d2b849a1890045f8abc8c3f5dfb37e5d8c508b0a924",
+    "slides": [
+        {
+            "end": 45,
+            "start": 27
+        }
+    ],
+    "source": "---\ntheme: tokyo-night\n---\n\n# Your next idea\n",
+    "timestamp": "2026-11-22T08:26:48.495Z",
+    "version": 1
+}

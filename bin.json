@@ -1,0 +1,37 @@
+[
+  {
+    "path": ".local/bin/fix-windows-permissions",
+    "kind": "script",
+    "size": 102
+  },
+  {
+    "path": ".local/bin/kimi",
+    "kind": "script",
+    "size": 161
+  },
+  {
+    "path": ".local/bin/omaphoenix",
+    "kind": "binary",
+    "size": 6166064
+  },
+  {
+    "path": ".local/bin/omaphoenix-audit-gui",
+    "kind": "binary",
+    "size": 24961216
+  },
+  {
+    "path": ".local/bin/omaphoenix-gui",
+    "kind": "binary",
+    "size": 26451000
+  },
+  {
+    "path": ".local/bin/omarchy-pomodoro",
+    "kind": "symlink",
+    "target": "/home/steven/.config/omarchy/plugins/pomodoro-omarchy/bin/omarchy-pomodoro"
+  },
+  {
+    "path": "/usr/local/bin/omakeyd",
+    "kind": "binary",
+    "size": 3408008
+  }
+]

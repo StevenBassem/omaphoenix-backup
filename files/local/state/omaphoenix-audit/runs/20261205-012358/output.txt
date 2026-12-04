@@ -1,0 +1,10 @@
+[WARN] Packages & updates: 458 pending repo updates
+[WARN] Boot & disk: Secure Boot is off, so a tampered bootloader or kernel would still boot
+[WARN] Kernel hardening (sysctl): kernel.kptr_restrict = 0 (want 1 or 2)
+[WARN] Kernel hardening (sysctl): kernel.kexec_load_disabled = 0 (want 1)
+[WARN] Kernel hardening (sysctl): net.ipv4.conf.all.send_redirects = 1 (want 0)
+[WARN] Kernel hardening (sysctl): net.ipv4.conf.all.log_martians = 0 (want 1)
+[WARN] Network exposure: Saved open (unencrypted) Wi-Fi networks, may auto-join:
+[WARN] Screen lock: Omarchy 'stay awake' is on: idle lock disabled
+[WARN] Services & persistence: Failed system units:
+[WARN] Secrets & credentials in home: Secret-like files readable by group/others:

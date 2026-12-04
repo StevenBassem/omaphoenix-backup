@@ -1,0 +1,13 @@
+[General]
+Version=202
+ViewPropsTimestamp=2026,11,19,16,48,53.248
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=ffmpegthumbnailer,glycin-image-rs,appimagethumbnail,com.github.xournalpp.xournalpp,audiothumbnail,glycin-heif,blenderthumbnail,papers,evince,comicbookthumbnail,cursorthumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,directorythumbnail,imagethumbnail,jpegthumbnail,glycin-jxl,kraorathumbnail,windowsexethumbnail,windowsimagethumbnail,gsf-office,mltpreview,mobithumbnail,opendocumentthumbnail,gsthumbnail,rawthumbnail,ffmpegthumbnailer-audio,glycin-svg,svgthumbnail,ffmpegthumbs

@@ -1,0 +1,1471 @@
+{
+  "format": 1,
+  "omarchy_version": "4.5.0-3",
+  "host": "laptop",
+  "hardware": "Dell Inc. Latitude 5310",
+  "user": "steven",
+  "shell": "/usr/bin/bash",
+  "audit": {
+    "tool": "omaphoenix (phx-audit)",
+    "version": "0.1.2",
+    "score": 94,
+    "grade": "A",
+    "warned": [
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/email-ca-bundle.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/objsign-ca-bundle.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/ACCVRAIZ1.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/AC_RAIZ_FNMT-RCM.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/ANF_Secure_Server_Root_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Actalis_Authentication_Root_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Amazon_Root_CA_1.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Amazon_Root_CA_2.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Amazon_Root_CA_3.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Amazon_Root_CA_4.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/BJCA_Global_Root_CA1.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/BJCA_Global_Root_CA2.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Buypass_Class_2_Root_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Buypass_Class_3_Root_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/CA_Disig_Root_R2.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/CFCA_EV_ROOT.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/COMODO_ECC_Certification_Authority.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/COMODO_RSA_Certification_Authority.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Certainly_Root_E1.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Certainly_Root_R1.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Certigna_Root_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Certum_EC-384_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Certum_Trusted_Network_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Certum_Trusted_Network_CA_2.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      },
+      {
+        "item": "local:share/flatpak/runtime/org.freedesktop.Platform/x86_64/25.08/d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef/files/etc/pki/ca-trust/extracted/pem/directory-hash/Certum_Trusted_Root_CA.pem",
+        "id": "secrets.loose_files",
+        "sev": "warn"
+      }
+    ]
+  },
+  "items": {
+    "bin": [
+      {
+        "id": ".local/bin/fix-windows-permissions",
+        "note": "script"
+      },
+      {
+        "id": ".local/bin/kimi",
+        "note": "script"
+      },
+      {
+        "id": ".local/bin/omaphoenix",
+        "note": "binary"
+      },
+      {
+        "id": ".local/bin/omaphoenix-audit-gui",
+        "note": "binary"
+      },
+      {
+        "id": ".local/bin/omaphoenix-gui",
+        "note": "binary"
+      },
+      {
+        "id": ".local/bin/omarchy-pomodoro",
+        "note": "symlink"
+      },
+      {
+        "id": "/usr/local/bin/omakeyd",
+        "note": "binary"
+      }
+    ],
+    "config": [
+      {
+        "id": ".config/Moonlight Game Streaming Project"
+      },
+      {
+        "id": ".config/MusicBrainz"
+      },
+      {
+        "id": ".config/Omacom"
+      },
+      {
+        "id": ".config/OpenTabletDriver"
+      },
+      {
+        "id": ".config/QtProject.conf"
+      },
+      {
+        "id": ".config/aether"
+      },
+      {
+        "id": ".config/alacritty"
+      },
+      {
+        "id": ".config/arkrc"
+      },
+      {
+        "id": ".config/audacity"
+      },
+      {
+        "id": ".config/autostart"
+      },
+      {
+        "id": ".config/baloofileinformationrc"
+      },
+      {
+        "id": ".config/brave-flags.conf"
+      },
+      {
+        "id": ".config/btop"
+      },
+      {
+        "id": ".config/chromium-flags.conf"
+      },
+      {
+        "id": ".config/cliamp"
+      },
+      {
+        "id": ".config/dconf"
+      },
+      {
+        "id": ".config/designcraft"
+      },
+      {
+        "id": ".config/dev.psysonic.player"
+      },
+      {
+        "id": ".config/dolphinrc"
+      },
+      {
+        "id": ".config/environment.d"
+      },
+      {
+        "id": ".config/fcitx"
+      },
+      {
+        "id": ".config/fcitx5"
+      },
+      {
+        "id": ".config/filetypesrc"
+      },
+      {
+        "id": ".config/fontconfig"
+      },
+      {
+        "id": ".config/foot"
+      },
+      {
+        "id": ".config/fyne"
+      },
+      {
+        "id": ".config/gcloud"
+      },
+      {
+        "id": ".config/gh"
+      },
+      {
+        "id": ".config/ghostty"
+      },
+      {
+        "id": ".config/git"
+      },
+      {
+        "id": ".config/go"
+      },
+      {
+        "id": ".config/google-chrome"
+      },
+      {
+        "id": ".config/google-chrome-beta"
+      },
+      {
+        "id": ".config/google-chrome-unstable"
+      },
+      {
+        "id": ".config/gtk-3.0"
+      },
+      {
+        "id": ".config/gtk-4.0"
+      },
+      {
+        "id": ".config/gws"
+      },
+      {
+        "id": ".config/gws-omarchy-calendar"
+      },
+      {
+        "id": ".config/herdr"
+      },
+      {
+        "id": ".config/htop"
+      },
+      {
+        "id": ".config/hype"
+      },
+      {
+        "id": ".config/hypr"
+      },
+      {
+        "id": ".config/hyprland-mimeapps.list"
+      },
+      {
+        "id": ".config/hyprland-preview-share-picker"
+      },
+      {
+        "id": ".config/ibus"
+      },
+      {
+        "id": ".config/imv"
+      },
+      {
+        "id": ".config/katevirc"
+      },
+      {
+        "id": ".config/kdeglobals"
+      },
+      {
+        "id": ".config/kdenliverc"
+      },
+      {
+        "id": ".config/kiorc"
+      },
+      {
+        "id": ".config/kitty"
+      },
+      {
+        "id": ".config/ktrashrc"
+      },
+      {
+        "id": ".config/kwalletrc"
+      },
+      {
+        "id": ".config/lazygit"
+      },
+      {
+        "id": ".config/libreoffice"
+      },
+      {
+        "id": ".config/localsend-cli"
+      },
+      {
+        "id": ".config/microsoft-edge"
+      },
+      {
+        "id": ".config/microsoft-edge-dev"
+      },
+      {
+        "id": ".config/mimeapps.list"
+      },
+      {
+        "id": ".config/mise"
+      },
+      {
+        "id": ".config/mpv"
+      },
+      {
+        "id": ".config/nautilus"
+      },
+      {
+        "id": ".config/nvim"
+      },
+      {
+        "id": ".config/okularpartrc"
+      },
+      {
+        "id": ".config/okularrc"
+      },
+      {
+        "id": ".config/omacom"
+      },
+      {
+        "id": ".config/omakey"
+      },
+      {
+        "id": ".config/omarchy"
+      },
+      {
+        "id": ".config/opencode"
+      },
+      {
+        "id": ".config/procps"
+      },
+      {
+        "id": ".config/pulse"
+      },
+      {
+        "id": ".config/session"
+      },
+      {
+        "id": ".config/spotify"
+      },
+      {
+        "id": ".config/starship.toml"
+      },
+      {
+        "id": ".config/supersonic"
+      },
+      {
+        "id": ".config/systemd"
+      },
+      {
+        "id": ".config/tensaku"
+      },
+      {
+        "id": ".config/tmux"
+      },
+      {
+        "id": ".config/user-dirs.dirs"
+      },
+      {
+        "id": ".config/uwsm"
+      },
+      {
+        "id": ".config/vlc"
+      },
+      {
+        "id": ".config/windows"
+      },
+      {
+        "id": ".config/wireplumber"
+      },
+      {
+        "id": ".config/xdg-desktop-portal"
+      },
+      {
+        "id": ".config/xournalpp"
+      },
+      {
+        "id": ".config/yay"
+      },
+      {
+        "id": ".XCompose"
+      },
+      {
+        "id": ".bash_logout"
+      },
+      {
+        "id": ".bash_profile"
+      },
+      {
+        "id": ".bashrc"
+      },
+      {
+        "id": ".boto"
+      }
+    ],
+    "etc": [
+      {
+        "id": "/etc/skel/.bashrc",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/nsswitch.conf",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/locale.gen",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/pacman.conf",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/security/faillock.conf",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/security/pam_env.conf",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/plymouth/plymouthd.conf",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/conf.d/snapper",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/systemd/resolved.conf",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/ufw/after.rules",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/ufw/after6.rules",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/ufw/ufw.conf",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/ufw/user.rules",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/ufw/user6.rules",
+        "note": "modified"
+      },
+      {
+        "id": "/etc/pacman.d/hooks/99-omarchy-limine.hook",
+        "note": "added"
+      },
+      {
+        "id": "/etc/modprobe.d/hid_apple.conf",
+        "note": "added"
+      },
+      {
+        "id": "/etc/modules-load.d/omakey.conf",
+        "note": "added"
+      },
+      {
+        "id": "/etc/udev/rules.d/70-omakey-uinput.rules",
+        "note": "added"
+      },
+      {
+        "id": "/etc/udev/rules.d/99-xppen-uinput.rules",
+        "note": "added"
+      },
+      {
+        "id": "/etc/sysctl.d/99-zz-hardening.conf",
+        "note": "added"
+      },
+      {
+        "id": "/etc/NetworkManager/conf.d/20-omarchy-dns.conf",
+        "note": "added"
+      },
+      {
+        "id": "/etc/systemd/logind.conf.d/99-power-button.conf",
+        "note": "added"
+      }
+    ],
+    "local": [
+      {
+        "id": "share/applications"
+      },
+      {
+        "id": "share/icons"
+      },
+      {
+        "id": "state/omarchy/toggles"
+      },
+      {
+        "id": "state/omarchy/settings"
+      },
+      {
+        "id": "state/omarchy/workspace-layouts"
+      },
+      {
+        "id": "state/flea"
+      },
+      {
+        "id": "state/herdr"
+      },
+      {
+        "id": "state/hype"
+      },
+      {
+        "id": "state/omaphoenix-audit"
+      },
+      {
+        "id": "state/tensaku"
+      },
+      {
+        "id": "state/wireplumber"
+      },
+      {
+        "id": "state/xournalpp"
+      }
+    ],
+    "pkg-aur": [
+      {
+        "id": "freerdp2"
+      },
+      {
+        "id": "nbfc-linux"
+      },
+      {
+        "id": "obs-studio-plugin-browser"
+      },
+      {
+        "id": "psysonic"
+      },
+      {
+        "id": "xp-pen-tablet"
+      }
+    ],
+    "pkg-other": [
+      {
+        "id": "mise:claude",
+        "note": "2.1.337"
+      },
+      {
+        "id": "mise:codex",
+        "note": "0.174.0"
+      },
+      {
+        "id": "mise:gh",
+        "note": "2.106.0"
+      },
+      {
+        "id": "mise:node",
+        "note": "26.14.0"
+      },
+      {
+        "id": "mise:npm:@moonshot-ai/kimi-code",
+        "note": "2.9.0"
+      },
+      {
+        "id": "mise:uv",
+        "note": "0.13.13"
+      },
+      {
+        "id": "npm:@googleworkspace/cli",
+        "note": "0.22.5"
+      }
+    ],
+    "pkg-repo": [
+      {
+        "id": "aether"
+      },
+      {
+        "id": "alsa-utils"
+      },
+      {
+        "id": "ark"
+      },
+      {
+        "id": "asdcontrol"
+      },
+      {
+        "id": "audacity"
+      },
+      {
+        "id": "base"
+      },
+      {
+        "id": "base-devel"
+      },
+      {
+        "id": "bash-completion"
+      },
+      {
+        "id": "bat"
+      },
+      {
+        "id": "bluez"
+      },
+      {
+        "id": "bluez-tools"
+      },
+      {
+        "id": "bluez-utils"
+      },
+      {
+        "id": "bolt"
+      },
+      {
+        "id": "brave-bin"
+      },
+      {
+        "id": "brightnessctl"
+      },
+      {
+        "id": "btop"
+      },
+      {
+        "id": "btrfs-progs"
+      },
+      {
+        "id": "chromium"
+      },
+      {
+        "id": "clang"
+      },
+      {
+        "id": "cliamp"
+      },
+      {
+        "id": "cups"
+      },
+      {
+        "id": "cups-filters"
+      },
+      {
+        "id": "cups-pk-helper"
+      },
+      {
+        "id": "ddcutil"
+      },
+      {
+        "id": "disktree-bin"
+      },
+      {
+        "id": "docker"
+      },
+      {
+        "id": "docker-buildx"
+      },
+      {
+        "id": "docker-compose"
+      },
+      {
+        "id": "dosfstools"
+      },
+      {
+        "id": "dotnet-runtime"
+      },
+      {
+        "id": "efibootmgr"
+      },
+      {
+        "id": "evince"
+      },
+      {
+        "id": "exfatprogs"
+      },
+      {
+        "id": "expac"
+      },
+      {
+        "id": "eza"
+      },
+      {
+        "id": "fastfetch"
+      },
+      {
+        "id": "fcitx5"
+      },
+      {
+        "id": "fcitx5-chewing"
+      },
+      {
+        "id": "fcitx5-chinese-addons"
+      },
+      {
+        "id": "fcitx5-gtk"
+      },
+      {
+        "id": "fcitx5-hangul"
+      },
+      {
+        "id": "fcitx5-mozc"
+      },
+      {
+        "id": "fcitx5-qt"
+      },
+      {
+        "id": "fd"
+      },
+      {
+        "id": "ffmpegthumbnailer"
+      },
+      {
+        "id": "ffmpegthumbs"
+      },
+      {
+        "id": "firefox"
+      },
+      {
+        "id": "flea"
+      },
+      {
+        "id": "foot"
+      },
+      {
+        "id": "freerdp"
+      },
+      {
+        "id": "fzf"
+      },
+      {
+        "id": "git"
+      },
+      {
+        "id": "gliff"
+      },
+      {
+        "id": "gnome-disk-utility"
+      },
+      {
+        "id": "gnome-keyring"
+      },
+      {
+        "id": "gnome-themes-extra"
+      },
+      {
+        "id": "gpu-screen-recorder"
+      },
+      {
+        "id": "grim"
+      },
+      {
+        "id": "gst-plugin-pipewire"
+      },
+      {
+        "id": "gvfs-mtp"
+      },
+      {
+        "id": "gvfs-nfs"
+      },
+      {
+        "id": "gvfs-smb"
+      },
+      {
+        "id": "herdr"
+      },
+      {
+        "id": "htop"
+      },
+      {
+        "id": "hype"
+      },
+      {
+        "id": "hyprland"
+      },
+      {
+        "id": "hyprland-guiutils"
+      },
+      {
+        "id": "hyprland-preview-share-picker"
+      },
+      {
+        "id": "hyprpicker"
+      },
+      {
+        "id": "hyprsunset"
+      },
+      {
+        "id": "iftop"
+      },
+      {
+        "id": "imagemagick"
+      },
+      {
+        "id": "imv"
+      },
+      {
+        "id": "inetutils"
+      },
+      {
+        "id": "inotify-tools"
+      },
+      {
+        "id": "intel-media-driver"
+      },
+      {
+        "id": "intel-ucode"
+      },
+      {
+        "id": "inxi"
+      },
+      {
+        "id": "iperf3"
+      },
+      {
+        "id": "jq"
+      },
+      {
+        "id": "jre-openjdk"
+      },
+      {
+        "id": "kdegraphics-thumbnailers"
+      },
+      {
+        "id": "kdenlive"
+      },
+      {
+        "id": "kernel-modules-hook"
+      },
+      {
+        "id": "kio-admin"
+      },
+      {
+        "id": "lazydocker"
+      },
+      {
+        "id": "lazygit"
+      },
+      {
+        "id": "less"
+      },
+      {
+        "id": "libpulse"
+      },
+      {
+        "id": "libreoffice-fresh"
+      },
+      {
+        "id": "libvips"
+      },
+      {
+        "id": "libyaml"
+      },
+      {
+        "id": "limine"
+      },
+      {
+        "id": "linux-firmware"
+      },
+      {
+        "id": "linux-omarchy"
+      },
+      {
+        "id": "linux-omarchy-headers"
+      },
+      {
+        "id": "llvm"
+      },
+      {
+        "id": "localsend"
+      },
+      {
+        "id": "lua51"
+      },
+      {
+        "id": "luarocks"
+      },
+      {
+        "id": "man-db"
+      },
+      {
+        "id": "mariadb-libs"
+      },
+      {
+        "id": "mise-bin"
+      },
+      {
+        "id": "mkinitcpio"
+      },
+      {
+        "id": "monologue"
+      },
+      {
+        "id": "moonlight-qt"
+      },
+      {
+        "id": "mpv"
+      },
+      {
+        "id": "mpv-mpris"
+      },
+      {
+        "id": "nautilus"
+      },
+      {
+        "id": "nautilus-python"
+      },
+      {
+        "id": "networkmanager"
+      },
+      {
+        "id": "noto-fonts"
+      },
+      {
+        "id": "noto-fonts-cjk"
+      },
+      {
+        "id": "noto-fonts-emoji"
+      },
+      {
+        "id": "nss-mdns"
+      },
+      {
+        "id": "nvtop"
+      },
+      {
+        "id": "obs-studio"
+      },
+      {
+        "id": "obsidian"
+      },
+      {
+        "id": "omacalc"
+      },
+      {
+        "id": "omacut"
+      },
+      {
+        "id": "omarchy"
+      },
+      {
+        "id": "omarchy-hyprland-titlebars"
+      },
+      {
+        "id": "omarchy-keyring"
+      },
+      {
+        "id": "omarchy-nvim"
+      },
+      {
+        "id": "omarchy-power-profiles-daemon"
+      },
+      {
+        "id": "omarchy-settings"
+      },
+      {
+        "id": "omasnap"
+      },
+      {
+        "id": "omawrite"
+      },
+      {
+        "id": "openai-codex-desktop"
+      },
+      {
+        "id": "openbsd-netcat"
+      },
+      {
+        "id": "owe"
+      },
+      {
+        "id": "owe-lockfeed"
+      },
+      {
+        "id": "pacman-contrib"
+      },
+      {
+        "id": "pamixer"
+      },
+      {
+        "id": "picard"
+      },
+      {
+        "id": "pinta"
+      },
+      {
+        "id": "pipewire"
+      },
+      {
+        "id": "pipewire-alsa"
+      },
+      {
+        "id": "pipewire-jack"
+      },
+      {
+        "id": "pipewire-pulse"
+      },
+      {
+        "id": "plocate"
+      },
+      {
+        "id": "polkit-gnome"
+      },
+      {
+        "id": "postgresql-libs"
+      },
+      {
+        "id": "python-gobject"
+      },
+      {
+        "id": "python-icalendar"
+      },
+      {
+        "id": "python-poetry-core"
+      },
+      {
+        "id": "python-recurring-ical-events"
+      },
+      {
+        "id": "qemu-user-static-binfmt"
+      },
+      {
+        "id": "qrencode"
+      },
+      {
+        "id": "qt5-base"
+      },
+      {
+        "id": "qt5-x11extras"
+      },
+      {
+        "id": "qt6-imageformats"
+      },
+      {
+        "id": "quickshell"
+      },
+      {
+        "id": "ripgrep"
+      },
+      {
+        "id": "ruby"
+      },
+      {
+        "id": "sddm"
+      },
+      {
+        "id": "signal-desktop"
+      },
+      {
+        "id": "signed"
+      },
+      {
+        "id": "slurp"
+      },
+      {
+        "id": "socat"
+      },
+      {
+        "id": "sof-firmware"
+      },
+      {
+        "id": "starship"
+      },
+      {
+        "id": "sudo"
+      },
+      {
+        "id": "sushi"
+      },
+      {
+        "id": "system-config-printer"
+      },
+      {
+        "id": "telegram-desktop"
+      },
+      {
+        "id": "tesseract"
+      },
+      {
+        "id": "tesseract-data-eng"
+      },
+      {
+        "id": "thermald"
+      },
+      {
+        "id": "tldr"
+      },
+      {
+        "id": "tmux"
+      },
+      {
+        "id": "tobi-try"
+      },
+      {
+        "id": "tree-sitter-cli"
+      },
+      {
+        "id": "ttf-ia-writer"
+      },
+      {
+        "id": "ttf-jetbrains-mono-nerd-basic"
+      },
+      {
+        "id": "ttfx"
+      },
+      {
+        "id": "tzupdate"
+      },
+      {
+        "id": "udiskie"
+      },
+      {
+        "id": "ufw"
+      },
+      {
+        "id": "ufw-docker"
+      },
+      {
+        "id": "usage"
+      },
+      {
+        "id": "uwsm"
+      },
+      {
+        "id": "vi"
+      },
+      {
+        "id": "visual-studio-code-bin"
+      },
+      {
+        "id": "vlc"
+      },
+      {
+        "id": "vpl-gpu-rt"
+      },
+      {
+        "id": "vulkan-intel"
+      },
+      {
+        "id": "whois"
+      },
+      {
+        "id": "wireless-regdb"
+      },
+      {
+        "id": "wireplumber"
+      },
+      {
+        "id": "wl-clipboard"
+      },
+      {
+        "id": "woff2-font-awesome"
+      },
+      {
+        "id": "wtype"
+      },
+      {
+        "id": "xdg-desktop-portal-gtk"
+      },
+      {
+        "id": "xdg-desktop-portal-hyprland"
+      },
+      {
+        "id": "xdg-terminal-exec"
+      },
+      {
+        "id": "xorg-xsetroot"
+      },
+      {
+        "id": "xournalpp"
+      },
+      {
+        "id": "yaru-icon-theme"
+      },
+      {
+        "id": "yay"
+      },
+      {
+        "id": "yt-dlp"
+      },
+      {
+        "id": "zbar"
+      },
+      {
+        "id": "zotero"
+      },
+      {
+        "id": "zoxide"
+      },
+      {
+        "id": "zram-generator"
+      }
+    ],
+    "plugin": [
+      {
+        "id": "gladimdim.omakey",
+        "note": "git"
+      },
+      {
+        "id": "pomodoro-omarchy",
+        "note": "git"
+      },
+      {
+        "id": "steven.weather",
+        "note": "copy"
+      },
+      {
+        "id": "tmn73.calendar",
+        "note": "git"
+      }
+    ],
+    "secret": [
+      {
+        "id": ".ssh/config"
+      },
+      {
+        "id": ".ssh/known_hosts"
+      },
+      {
+        "id": ".ssh/known_hosts.old"
+      },
+      {
+        "id": ".claude.json"
+      }
+    ],
+    "service": [
+      {
+        "id": "system/cups.path"
+      },
+      {
+        "id": "system/avahi-daemon.service"
+      },
+      {
+        "id": "system/bluetooth.service"
+      },
+      {
+        "id": "system/cups.service"
+      },
+      {
+        "id": "system/limine-snapper-sync.service"
+      },
+      {
+        "id": "system/linux-modules-cleanup.service"
+      },
+      {
+        "id": "system/lm_sensors.service"
+      },
+      {
+        "id": "system/NetworkManager-dispatcher.service"
+      },
+      {
+        "id": "system/NetworkManager.service"
+      },
+      {
+        "id": "system/power-profiles-daemon.service"
+      },
+      {
+        "id": "system/sddm.service"
+      },
+      {
+        "id": "system/systemd-oomd.service"
+      },
+      {
+        "id": "system/systemd-resolved.service"
+      },
+      {
+        "id": "system/systemd-timesyncd.service"
+      },
+      {
+        "id": "system/thermald.service"
+      },
+      {
+        "id": "system/ufw.service"
+      },
+      {
+        "id": "system/avahi-daemon.socket"
+      },
+      {
+        "id": "system/cups.socket"
+      },
+      {
+        "id": "system/docker.socket"
+      },
+      {
+        "id": "system/systemd-oomd.socket"
+      },
+      {
+        "id": "system/systemd-resolved-monitor.socket"
+      },
+      {
+        "id": "system/systemd-resolved-varlink.socket"
+      },
+      {
+        "id": "system/systemd-userdbd.socket"
+      },
+      {
+        "id": "system/snapper-cleanup.timer"
+      },
+      {
+        "id": "user/bt-agent.service"
+      },
+      {
+        "id": "user/omakeyd.service"
+      },
+      {
+        "id": "user/omarchy-crash-watch.service"
+      },
+      {
+        "id": "user/omarchy-fcitx5.service"
+      },
+      {
+        "id": "user/omarchy-migrate-notify.service"
+      },
+      {
+        "id": "user/omarchy-recover-internal-monitor.service"
+      },
+      {
+        "id": "user/omarchy-sleep-lock.service"
+      },
+      {
+        "id": "user/owed.service"
+      },
+      {
+        "id": "user/pipewire-pulse.service"
+      },
+      {
+        "id": "user/wireplumber.service"
+      },
+      {
+        "id": "user/xdg-user-dirs.service"
+      },
+      {
+        "id": "user/xppentablet.service"
+      },
+      {
+        "id": "user/gcr-ssh-agent.socket"
+      },
+      {
+        "id": "user/gnome-keyring-daemon.socket"
+      },
+      {
+        "id": "user/p11-kit-server.socket"
+      },
+      {
+        "id": "user/pipewire-pulse.socket"
+      },
+      {
+        "id": "user/pipewire.socket"
+      },
+      {
+        "id": "user/omarchy-calendar-sync.timer"
+      }
+    ],
+    "theme": [
+      {
+        "id": "argentina-light",
+        "note": "git"
+      },
+      {
+        "id": "milkmatcha-light",
+        "note": "git"
+      },
+      {
+        "id": "quattrocento-light",
+        "note": "git"
+      },
+      {
+        "id": "sakura-mochi",
+        "note": "git"
+      },
+      {
+        "id": "snow",
+        "note": "git"
+      },
+      {
+        "id": "solarized-light",
+        "note": "git"
+      },
+      {
+        "id": "tokyo-day",
+        "note": "git"
+      },
+      {
+        "id": "venice-from-above",
+        "note": "git"
+      },
+      {
+        "id": "vitesse-light",
+        "note": "git"
+      },
+      {
+        "id": "whitegold",
+        "note": "git"
+      },
+      {
+        "id": "windows-xp",
+        "note": "copy"
+      }
+    ]
+  }
+}

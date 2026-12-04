@@ -1,0 +1,112 @@
+[
+  {
+    "path": "/etc/skel/.bashrc",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/nsswitch.conf",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/locale.gen",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/pacman.conf",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/security/faillock.conf",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/security/pam_env.conf",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/plymouth/plymouthd.conf",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/conf.d/snapper",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/systemd/resolved.conf",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/ufw/after.rules",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/ufw/after6.rules",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/ufw/ufw.conf",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/ufw/user.rules",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/ufw/user6.rules",
+    "mode": 420,
+    "why": "modified"
+  },
+  {
+    "path": "/etc/pacman.d/hooks/99-omarchy-limine.hook",
+    "mode": 420,
+    "why": "added"
+  },
+  {
+    "path": "/etc/modprobe.d/hid_apple.conf",
+    "mode": 420,
+    "why": "added"
+  },
+  {
+    "path": "/etc/modules-load.d/omakey.conf",
+    "mode": 420,
+    "why": "added"
+  },
+  {
+    "path": "/etc/udev/rules.d/70-omakey-uinput.rules",
+    "mode": 420,
+    "why": "added"
+  },
+  {
+    "path": "/etc/udev/rules.d/99-xppen-uinput.rules",
+    "mode": 420,
+    "why": "added"
+  },
+  {
+    "path": "/etc/sysctl.d/99-zz-hardening.conf",
+    "mode": 420,
+    "why": "added"
+  },
+  {
+    "path": "/etc/NetworkManager/conf.d/20-omarchy-dns.conf",
+    "mode": 420,
+    "why": "added"
+  },
+  {
+    "path": "/etc/systemd/logind.conf.d/99-power-button.conf",
+    "mode": 420,
+    "why": "added"
+  }
+]

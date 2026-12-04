@@ -1,0 +1,37 @@
+[
+  {
+    "manager": "mise",
+    "name": "claude",
+    "version": "2.1.337"
+  },
+  {
+    "manager": "mise",
+    "name": "codex",
+    "version": "0.174.0"
+  },
+  {
+    "manager": "mise",
+    "name": "gh",
+    "version": "2.106.0"
+  },
+  {
+    "manager": "mise",
+    "name": "node",
+    "version": "26.14.0"
+  },
+  {
+    "manager": "mise",
+    "name": "npm:@moonshot-ai/kimi-code",
+    "version": "2.9.0"
+  },
+  {
+    "manager": "mise",
+    "name": "uv",
+    "version": "0.13.13"
+  },
+  {
+    "manager": "npm",
+    "name": "@googleworkspace/cli",
+    "version": "0.22.5"
+  }
+]

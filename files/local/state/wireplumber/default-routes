@@ -1,0 +1,17 @@
+[default-routes]
+alsa_card.pci-0000_00_1f.3:output:analog-output-speaker={"latencyOffsetNsec":0, "channelVolumes":[0.342996, 0.342996], "channelMap":["FL", "FR"], "mute":false}
+alsa_card.pci-0000_00_1f.3:profile:output:analog-stereo+input:analog-stereo=["analog-input-internal-mic"]
+bluez_card.91_EB_75_C4_2F_19:output:headset-output={"latencyOffsetNsec":0, "channelVolumes":[1.000000, 1.000000], "channelMap":["FL", "FR"], "mute":false}
+bluez_card.91_EB_75_C4_2F_19:profile:a2dp-sink=["headset-output"]
+bluez_card.91_EB_75_C4_2F_19:output:headset-hf-output={"channelMap":["MONO"], "mute":false, "channelVolumes":[0.064000]}
+bluez_card.91_EB_75_C4_2F_19:profile:headset-head-unit=["headset-hf-output", "headset-input"]
+bluez_card.91_EB_75_C4_2F_19:input:headset-input={"channelMap":["MONO"], "mute":false, "channelVolumes":[1.000000]}
+alsa_card.pci-0000_00_1f.3:input:analog-input-internal-mic={"mute":false, "latencyOffsetNsec":0, "channelVolumes":[0.069812, 0.069812], "channelMap":["FL", "FR"]}
+alsa_card.pci-0000_00_1f.3:output:hdmi-output-0={"latencyOffsetNsec":0, "channelVolumes":[0.728985, 0.728985], "channelMap":["FL", "FR"], "iec958Codecs":["PCM"], "mute":false}
+alsa_card.pci-0000_00_1f.3:profile:output:hdmi-stereo=["hdmi-output-0"]
+bluez_card.E0_A5_F7_6E_F6_14:output:headset-output={"channelVolumes":[0.843592, 0.843592], "channelMap":["FL", "FR"], "mute":false, "latencyOffsetNsec":0}
+bluez_card.E0_A5_F7_6E_F6_14:profile:a2dp-sink=["headset-output"]
+bluez_card.5E_EC_9B_76_65_06:output:headset-output={"mute":false, "latencyOffsetNsec":0, "channelVolumes":[0.125000, 0.125000], "channelMap":["FL", "FR"]}
+bluez_card.5E_EC_9B_76_65_06:profile:a2dp-sink=["headset-output"]
+alsa_card.usb-Web_Camera_Web_Camera_241015140801-02:input:analog-input-mic={"mute":false, "latencyOffsetNsec":0, "channelVolumes":[0.351704], "channelMap":["MONO"]}
+alsa_card.usb-Web_Camera_Web_Camera_241015140801-02:profile:input:mono-fallback=["analog-input-mic"]

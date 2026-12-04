@@ -1,0 +1,132 @@
+{
+  "view": "grid",
+  "pickerView": "list",
+  "density": "compact",
+  "columns": [
+    "name",
+    "size",
+    "date"
+  ],
+  "columnsLimit": 3,
+  "columnWidths": {},
+  "addressBar": "breadcrumb",
+  "sort": {
+    "key": "name",
+    "reverse": false
+  },
+  "rememberSort": true,
+  "folderSorts": {},
+  "rememberViewPerFolder": false,
+  "folderViews": {},
+  "dual": {
+    "paths": [],
+    "focus": 0,
+    "split": 5000
+  },
+  "foldersFirst": true,
+  "groupByKind": false,
+  "hidden": true,
+  "langMarks": true,
+  "hiddenLast": false,
+  "showGitStatus": false,
+  "highlightToday": false,
+  "highlightHover": false,
+  "tabsAsIcons": false,
+  "emptyFolderOmi": true,
+  "emptyFolderRotate": true,
+  "wrapAtEnds": false,
+  "gridWrapRows": false,
+  "escapeUp": false,
+  "openMode": "double",
+  "clickRename": true,
+  "openFoldersWhileDragging": false,
+  "keyHints": false,
+  "startIn": "home",
+  "startFolder": "",
+  "lastPath": "/",
+  "lastTabs": {
+    "paths": [
+      "/"
+    ],
+    "index": 0
+  },
+  "newTab": "current",
+  "trashAutoEmpty": false,
+  "trashSweptOn": 0,
+  "places": {
+    "favourites": [
+      {
+        "path": "/home/steven/My Files",
+        "label": "My Files"
+      }
+    ],
+    "showHome": true,
+    "showRecent": false,
+    "showNetwork": true,
+    "showDevices": true,
+    "showTrash": true,
+    "driveSize": false,
+    "trashCount": false,
+    "showUnmounted": true,
+    "nearbyHosts": false,
+    "showTags": false,
+    "rail": "shown",
+    "autoHide": false,
+    "sidebarWidth": 192
+  },
+  "shelf": {
+    "enabled": false,
+    "bar": true,
+    "rail": "off",
+    "screenshots": true,
+    "recordings": true,
+    "recent": 3
+  },
+  "preview": {
+    "column": true,
+    "loadOn": "automatic",
+    "thumbnails": "media",
+    "thumbSize": "xlarge",
+    "thumbNetwork": false,
+    "thumbPhone": false,
+    "thumbUsb": true,
+    "ctrlZoom": true,
+    "volume": 100,
+    "width": 0,
+    "tracks": [],
+    "wrap": false
+  },
+  "previewFacts": "compact",
+  "keys": "default",
+  "display": {
+    "textSize": {
+      "mode": "system"
+    },
+    "hyprlandIcons": false
+  },
+  "menu": {
+    "hidden": [
+      "delete",
+      "openTerminal",
+      "placeMenu",
+      "runScript",
+      "moveto",
+      "copyto",
+      "copyAs",
+      "pasteAs",
+      "invertSelection",
+      "extThumbs",
+      "run",
+      "openAsText",
+      "openAgent",
+      "toggleHidden",
+      "toggleLangMarks"
+    ]
+  },
+  "updates": {
+    "autoCheck": true
+  },
+  "plugins": {},
+  "menuVersion": 1,
+  "stateVersion": 4
+}

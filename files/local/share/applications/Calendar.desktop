@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Calendar
+Comment=Calendar
+Exec=omarchy-launch-webapp "https://calendar.google.com/calendar/"
+Terminal=false
+Type=Application
+Icon=calendar
+StartupNotify=true
+StartupWMClass=chrome-calendar.google.com__calendar_-Default

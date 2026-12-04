@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=XPPen Tablet
+Comment=XPPen driver
+Exec=/usr/lib/pentablet/PenTablet
+Icon=/usr/share/icons/hicolor/256x256/apps/xppentablet.png
+Terminal=false
+Type=Application
+Categories=Utility;

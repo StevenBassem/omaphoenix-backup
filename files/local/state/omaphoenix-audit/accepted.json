@@ -1,0 +1,22 @@
+{
+  "Boot & disk|Secure Boot is off, so a tampered bootloader or kernel would still boot": {
+    "section": "Boot & disk",
+    "msg": "Secure Boot is off, so a tampered bootloader or kernel would still boot",
+    "at": 1796426915
+  },
+  "Network exposure|Saved open (unencrypted) Wi-Fi networks, may auto-join": {
+    "section": "Network exposure",
+    "msg": "Saved open (unencrypted) Wi-Fi networks, may auto-join",
+    "at": 1796426899
+  },
+  "Screen lock|Omarchy 'stay awake' is on: idle lock disabled": {
+    "section": "Screen lock",
+    "msg": "Omarchy 'stay awake' is on: idle lock disabled",
+    "at": 1796426591
+  },
+  "Services & persistence|Failed system units": {
+    "section": "Services & persistence",
+    "msg": "Failed system units",
+    "at": 1796426578
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "brightness": "MediumDark",
+  "screenMode": "normal",
+  "presentationReturn": "normal",
+  "frameEdges": true,
+  "rulers": true,
+  "guides": true,
+  "baselineGrid": false,
+  "documentGrid": false,
+  "textThreads": false,
+  "hiddenCharacters": false,
+  "taggedFrames": false,
+  "hiddenMenuItems": [],
+  "showFullMenus": false,
+  "scripts": [
+    [
+      "Number the pages",
+      "# A page-number frame at the bottom of the current page.\nframe.create {\"rect\": [288, 740, 324, 760], \"content\": \"text\", \"text\": \"\"}\ntext.select {\"story\": \"$0.story\", \"anchor\": 0, \"focus\": 0}\ntext.insert {\"text\": \"\\ue000\", \"raw\": true}"
+    ],
+    [
+      "Two-column grid",
+      "# Four text frames in a 2 × 2 grid.\nframe.grid {\"rect\": [36, 36, 576, 756], \"cols\": 2, \"rows\": 2, \"gutter\": 12}"
+    ]
+  ],
+  "tagMarkers": false,
+  "hiddenPanels": 0,
+  "skipDeletePagesWarning": false,
+  "pagesParentsHeight": null,
+  "pagesPanel": {
+    "pageSize": "medium",
+    "pageThumbnails": true,
+    "parentSize": "small",
+    "parentThumbnails": true,
+    "parentsVertical": true,
+    "pagesOnTop": false,
+    "resize": "parentsFixed"
+  },
+  "colorSettings": null,
+  "colorProfiles": [],
+  "proofColors": false,
+  "proofSetup": {
+    "target": {
+      "kind": "workingCmyk"
+    },
+    "intent": "relativeColorimetric",
+    "simulatePaper": false
+  },
+  "dynamicSpelling": false,
+  "storyEditorSize": 14.0,
+  "storyEditorDepthRuler": true,
+  "colorPickerComponent": "r",
+  "language": "",
+  "flattener": "",
+  "pdfExport": {
+    "preset": "Desktop Printing",
+    "standard": "none",
+    "compressImages": false,
+    "flatten": "",
+    "spreads": false,
+    "bleed": true,
+    "marksCrop": false,
+    "marksBleed": false,
+    "marksPageInfo": false,
+    "marksWeight": "0.25",
+    "marksOffset": "6",
+    "tagged": true
+  },
+  "exportBatch": null,
+  "stylePreview": false,
+  "displayQuality": "high",
+  "uiScale": 1.0,
+  "richBlack": true,
+  "overprintPreview": false,
+  "shortcuts": {},
+  "shortcutSets": {
+    "version": 1,
+    "active": "",
+    "sets": []
+  },
+  "controlBar": false,
+  "toolsDoubleColumn": false,
+  "dockTab": "properties",
+  "openPanel": null,
+  "floating": [],
+  "docking": {
+    "root": {
+      "Split": {
+        "axis": "Horizontal",
+        "size": {
+          "FixedSecond": 297.0
+        },
+        "first": {
+          "Tabs": {
+            "panels": [
+              "canvas"
+            ],
+            "active": 0
+          }
+        },
+        "second": {
+          "Dock": {
+            "side": "End",
+            "columns": [
+              {
+                "groups": [
+                  {
+                    "panels": [
+                      "properties",
+                      "pages",
+                      "layers"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  }
+                ],
+                "width": 260.0,
+                "iconic": false,
+                "iconic_width": 37.0
+              },
+              {
+                "groups": [
+                  {
+                    "panels": [
+                      "stroke",
+                      "color",
+                      "swatches",
+                      "gradient"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "effects"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "characterStyles",
+                      "paragraphStyles"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "character",
+                      "paragraph",
+                      "typography"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "glyphs",
+                      "story"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "table"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "textWrap"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "align",
+                      "pathfinder"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "flexLayout",
+                      "liquid"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "links",
+                      "library"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "info"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "attributes",
+                      "preflight",
+                      "separations"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "notes",
+                      "trackChanges",
+                      "conditions"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "hyperlinks",
+                      "bookmarks"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "buttons",
+                      "states"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "media",
+                      "transitions"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "articles",
+                      "tags"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  },
+                  {
+                    "panels": [
+                      "book",
+                      "dataMerge",
+                      "scripts"
+                    ],
+                    "active": 0,
+                    "minimized": false,
+                    "height": null
+                  }
+                ],
+                "width": 260.0,
+                "iconic": true,
+                "iconic_width": 36.0
+              }
+            ]
+          }
+        }
+      }
+    },
+    "floating": []
+  },
+  "autoCollapseIconicPanels": false,
+  "dockExpanded": true,
+  "units": "picas",
+  "workspace": "Essentials",
+  "customWorkspaces": [],
+  "recentNewDocuments": [],
+  "fontSample": "selected",
+  "fontPreviewSize": 1,
+  "refPoint": 0,
+  "alignTo": "selection",
+  "textStyleTab": 0,
+  "guidesLocked": false,
+  "smartGuides": true,
+  "snapToGuides": true,
+  "snapToDocumentGrid": false,
+  "alignEdges": true,
+  "alignCenters": true,
+  "smartDimensions": true,
+  "smartSpacing": true,
+  "snapZone": 4.0,
+  "formattingAffectsText": false,
+  "taskBar": true,
+  "taskBarPin": null,
+  "about": false,
+  "pendingUrls": []
+}

@@ -1,0 +1,86 @@
+{
+  "showHiddenCharacters": false,
+  "typographersQuotes": true,
+  "polygonSides": 6,
+  "starInset": 0.0,
+  "scaleStrokes": true,
+  "dimensionsIncludeStroke": true,
+  "transformationsAreTotals": true,
+  "absolutePageNumbers": false,
+  "highlightHj": false,
+  "highlightKeeps": false,
+  "highlightCustomTracking": false,
+  "highlightSubstitutedFonts": true,
+  "richBlackOutput": false,
+  "favoriteFonts": [],
+  "recentFonts": [],
+  "showFontNamesInEnglish": false,
+  "cjkFeatures": null,
+  "smartTextReflow": true,
+  "autocorrect": false,
+  "autocorrectList": [
+    [
+      "teh",
+      "the"
+    ],
+    [
+      "adn",
+      "and"
+    ],
+    [
+      "taht",
+      "that"
+    ],
+    [
+      "recieve",
+      "receive"
+    ],
+    [
+      "seperate",
+      "separate"
+    ],
+    [
+      "occured",
+      "occurred"
+    ],
+    [
+      "untill",
+      "until"
+    ],
+    [
+      "wich",
+      "which"
+    ],
+    [
+      "becuase",
+      "because"
+    ],
+    [
+      "definately",
+      "definitely"
+    ],
+    [
+      "thier",
+      "their"
+    ],
+    [
+      "alot",
+      "a lot"
+    ]
+  ],
+  "showAddedText": true,
+  "showNoteAnchors": true,
+  "recoveryMinutes": 0.5,
+  "documentPresets": [],
+  "exportPresets": [],
+  "linkTextFiles": false,
+  "recentFiles": [],
+  "recentFilesMax": 20,
+  "defaultUnits": {
+    "horizontalUnits": "picas",
+    "verticalUnits": "picas",
+    "rulerOrigin": "spread",
+    "keyboardIncrement": 1.0,
+    "kerningIncrement": 20.0
+  }
+}

@@ -1,0 +1,17 @@
+[Added Associations]
+application/x-ms-shortcut=com.microsoft.VSCode.desktop;
+audio/mpeg=vlc-2.desktop;
+audio/ogg=vlc-3.desktop;
+
+[Default Applications]
+audio/mpeg=vlc-2.desktop;
+audio/ogg=vlc-3.desktop;
+inode/directory=com.thisisgm.flea.desktop
+text/html=brave-browser.desktop
+x-scheme-handler/about=brave-browser.desktop
+x-scheme-handler/codex=chatgpt.desktop
+x-scheme-handler/http=brave-browser.desktop
+x-scheme-handler/https=brave-browser.desktop
+x-scheme-handler/mailto=brave-browser.desktop
+x-scheme-handler/unknown=brave-browser.desktop
+x-scheme-handler/webcal=brave-browser.desktop

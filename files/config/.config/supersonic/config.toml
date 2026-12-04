@@ -1,0 +1,133 @@
+[Application]
+WindowWidth = 992
+WindowHeight = 1034
+LastCheckedVersion = 'v0.22.1'
+LastLaunchedVersion = 'v0.22.1'
+EnableSystemTray = true
+CloseToSystemTray = false
+StartupPage = 'Albums'
+SettingsTab = 'General'
+AllowMultiInstance = false
+MaxImageCacheSizeMB = 50
+SavePlayQueue = true
+SaveQueueToServer = false
+DefaultPlaylistID = ''
+AddToPlaylistSkipDuplicates = false
+ShowTrackChangeNotification = false
+EnableLrcLib = true
+CustomLrcLibUrl = ''
+EnablePasswordStorage = true
+SkipSSLVerify = false
+EnqueueBatchSize = 100
+Language = 'auto'
+DisableDPIDetection = false
+EnableAutoUpdateChecker = true
+RequestTimeoutSeconds = 15
+EnableOSMediaPlayerAPIs = true
+ShowSidebar = true
+SidebarWidthFraction = 0.8
+SidebarTab = 'Play Queue'
+PreventScreensaverOnNowPlayingPage = false
+FontNormalTTF = ''
+FontBoldTTF = ''
+UIScaleSize = 'Normal'
+
+[[Servers]]
+ServerType = ''
+Hostname = 'http://192.168.1.100:4533'
+AltHostname = ''
+Username = 'steven'
+LegacyAuth = false
+SkipSSLVerify = true
+ID = 'c3a9455b-ce9e-4bef-8258-cb3984266790'
+Nickname = 'Homelab'
+Default = true
+SelectedLibrary = ''
+
+[AlbumPage]
+TracklistColumns = ['Artist', 'Time', 'Plays', 'Favorite', 'Rating']
+CompactHeader = false
+
+[AlbumsPage]
+SortOrder = 'Recently Added'
+ShowYears = false
+ShuffleMode = 'Tracks'
+PlayInOrder = false
+
+[ArtistPage]
+InitialView = 'Discography'
+DiscographySort = ''
+TracklistColumns = ['Album', 'Time', 'Plays', 'Favorite', 'Rating']
+CompactHeader = false
+
+[ArtistsPage]
+SortOrder = 'Name (A-Z)'
+
+[FavoritesPage]
+InitialView = 'Albums'
+TracklistColumns = ['Album', 'Time', 'Plays']
+ShowAlbumYears = false
+
+[GridView]
+CardSize = 200.0
+
+[PlaylistPage]
+TracklistColumns = ['Album', 'Time', 'Plays']
+CompactHeader = false
+
+[PlaylistsPage]
+InitialView = 'List'
+
+[TracksPage]
+TracklistColumns = ['Album', 'Time', 'Plays']
+
+[NowPlayingConfig]
+InitialView = 'Play Queue'
+UseBackgroundImage = true
+
+[Playback]
+Autoplay = false
+Shuffle = false
+RepeatMode = 'None'
+SkipOneStarWhenShuffling = false
+SkipKeywordWhenShuffling = ''
+UseWaveformSeekbar = false
+
+[LocalPlayback]
+AudioDeviceName = 'auto'
+AudioExclusive = false
+InMemoryCacheSizeMB = 30
+Volume = 80
+EqualizerEnabled = false
+EqualizerType = 'ISO15Band'
+EqualizerPreamp = 0.0
+GraphicEqualizerBands = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+ActiveEQPresetName = ''
+AutoEQProfilePath = ''
+AutoEQProfileName = ''
+PauseFade = true
+
+[Scrobbling]
+Enabled = true
+ThresholdTimeSeconds = 240
+ThresholdPercent = 50
+
+[ReplayGain]
+Mode = 'no'
+PreampGainDB = 0.0
+PreventClipping = true
+
+[Transcoding]
+ForceRawFile = false
+RequestTranscode = false
+Codec = 'opus'
+MaxBitRateKBPS = 160
+
+[Theme]
+ThemeFile = ''
+Appearance = 'Dark'
+UseRoundedImageCorners = true
+
+[PeakMeter]
+WindowHeight = 100
+WindowWidth = 375

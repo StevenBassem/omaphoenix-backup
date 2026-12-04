@@ -1,0 +1,5 @@
+freerdp2
+nbfc-linux
+obs-studio-plugin-browser
+psysonic
+xp-pen-tablet

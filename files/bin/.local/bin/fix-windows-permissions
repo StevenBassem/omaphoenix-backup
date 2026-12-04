@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+chmod 00700 "$HOME/Windows"
+stat -c '%A %a %n' "$HOME/Windows"

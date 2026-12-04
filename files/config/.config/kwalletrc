@@ -1,0 +1,9 @@
+[KSecretD]
+Enabled=false
+
+[Wallet]
+Default Wallet=
+Enabled=true
+
+[org.freedesktop.secrets]
+apiEnabled=true
